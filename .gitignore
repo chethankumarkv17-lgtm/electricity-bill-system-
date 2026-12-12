@@ -1,0 +1,6 @@
+out/
+out-test/
+data/
+test-data/
+*.class
+*.log
